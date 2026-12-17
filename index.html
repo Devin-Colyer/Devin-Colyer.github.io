@@ -1,35 +1,405 @@
 <!DOCTYPE html>
+<html lang="en">
 
-<html lang="en-GB">
+<head>
     <meta charset="UTF-8">
-    <title>Dev Colyer</title>
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="author" content="Devin Colyer">
+    <meta name="description"
+        content="Devin Colyer — Software Engineer. ServiceNow GRC developer in regulated banking; Abertay game development graduate.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <style>
-    html, body {font-family:"Verdana",sans-serif}
-    h1,h2,h3,h4,h5,h6 {font-family:"Segoe UI",sans-serif}
-    </style>
-    <script src=""></script>
-    <body>
+    <script>
+        (function () {
+            var stored = localStorage.getItem('theme');
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = stored || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+    <title>Devin Colyer — Software Engineer</title>
+</head>
 
-        <div class="navbar">
-            <a class="active" href="#home">Home</a>
+<body>
+    <div class="navbar">
+        <button class="navbar-toggler" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="nav-container">
             <a href="#about">About</a>
             <a href="#portfolio">Portfolio</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode">
+                <span class="theme-icon">☾</span>
+            </button>
         </div>
+    </div>
 
-        <img title="Obi-Wan Kenobi saying &quot;Hello there.&quot;" src="content/SQUhP5T.gif" alt="Obi-Wan Kenobi saying &quot;Hello there.&quot;" style="width:100%">
-
-        <div class="paragraph">
-            <h1>I'm Dev Colyer. Game Programmer.</h1>
+    <div class="content">
+        <section id="about">
+            <h1>Devin Colyer</h1>
+            <img src="content/20240801_173018.jpg" alt="Devin Colyer" class="profile-photo">
+            <h2>About Me</h2>
             <p>
-                'Sup! I'm Dev Colyer, a hardworking, entry-level, game programmer, looking for industry work as a gameplay programmer.
-                I'm inspired by many games and other media to create interesting, fun, and accessible experiences which give players lasting memories.
-                Some of the works that really inspire me are classics like Dark Souls, Halo, and Devil May Cry.
-                While others are indie games like Blasphemous, Slay the Spire, and Coffee Talk.
-                I strive to ensure my code is efficient, well-structured, and thoroughly documented.
+                I'm a software engineer with two years' professional experience building secure systems in a
+                regulated banking environment — most recently as a ServiceNow GRC developer at NatWest, where I
+                built an executive reporting dashboard used by CISO and Chief Security Technology Officer-level
+                stakeholders and cut regression testing time from 3 days to 4 hours.
+                <br><br>
+                I studied Computer Game Applications Development at Abertay University, where I solo-built a fully
+                playable three-level Souls-like metroidvania demo in Unreal Engine 4 for my honours dissertation,
+                testing whether difficulty can be preserved while improving accessibility. It can — the project
+                scored a 4.0. I care about accessible design, data-driven iteration, and shipping things that
+                actually work.
+                <br><br>
+                I'm currently looking for my next role — game development, platform engineering, or
+                security-adjacent software engineering.
+                <br><br>
+                When I'm not coding you'll find me on the road on my Honda CBF600, slinging spells in Magic: The
+                Gathering, diving into tabletop RPGs like Vampire: The Masquerade, writing and playing music, or
+                making costumes and props for conventions like MCM Comic Con.
             </p>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="portfolio">
+                <div class="portfolio-item">
+                    <h3>Souls-like Accessibility Demo</h3>
+                    <a href="https://devin-colyer.itch.io/soulslike-accessibility-test">
+                        <img src="https://img.itch.zone/aW1hZ2UvMTU3NjAwNy85MjA0NzYzLnBuZw==/794x1000/5i02r7.png"
+                            alt="Screenshot of the Souls-like Accessibility Demo — a 2D Souls-like metroidvania built solo in Unreal Engine 4"
+                            class="portfolio-img">
+                    </a>
+                    <p><strong>Role:</strong> Solo developer — all code, systems, and design (art assets credited on
+                        itch.io)</p>
+                    <p><a href="https://devin-colyer.itch.io/soulslike-accessibility-test">Play the demo</a> ·
+                        <a href="https://www.youtube.com/watch?v=TCpn5hn8o9o">Trailer</a> ·
+                        <a href="https://devin-colyer.itch.io/soulslike-accessibility-test">Dissertation (PDF)</a>
+                    </p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>R'lyeh Employee Management System</h3>
+                    <a href="https://github.com/GilbertR-Programmer/EmployeesGroup2">
+                        <img src="content/SwingGui.jpg"
+                            alt="A swing GUI showing the search results from an Employee Management System. The results come from a search of employees between the ages of 30 and 40"
+                            class="portfolio-img">
+                    </a>
+                    <p><strong>Role:</strong> Software Engineer</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Crunchy Crew CRM (Crunchy Relationship System)</h3>
+                    <a href="https://github.com/l-hepper/CrunchyCrewProject">
+                        <img src="content/CrunchyCrewCRM.png"
+                            alt="A console interface showing the startup response from the CrunchyCrewCRM."
+                            class="portfolio-img">
+                    </a>
+                    <p><strong>Role:</strong> Software Engineer</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Yggdrasil World Database</h3>
+                    <a href="https://github.com/DevColyer/YggdrasilDatabase">
+                        <img src="content/Yggdrasil.png"
+                            alt="A wireframe GUI showing the one of the search functions made possible by the Mjölnir API."
+                            class="portfolio-img">
+                    </a>
+                    <p><strong>Role:</strong> Software Engineer</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Doomflix Movie Website</h3>
+                    <a href="https://github.com/katabeth/FantasticNine">
+                        <img src="content/DoomFlix.png" alt="A screenshot of the Doomflix website."
+                            class="portfolio-img">
+                    </a>
+                    <p><strong>Role:</strong> Security Engineer — encryption, API key management, authentication</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Abertay Game Jam Manager 2023</h3>
+                    <a href="https://github.com/RowanBoat/AbertayGameJamManager2023">
+                        <img src="content/GameJamManager.png"
+                            alt="Screenshot of Abertay Game Jam Manager 2023 — a 2D comedy sim game-jam project"
+                            class="portfolio-img">
+                    </a>
+                    <p><strong>Role:</strong> Gameplay Programmer — all gameplay systems</p>
+                </div>
             </div>
-    </body>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience">
+                <div class="experience-item">
+                    <h3>ServiceNow Developer (Security &amp; GRC) — NatWest via Sparta Global</h3>
+                    <p class="meta">October 2024 – December 2026 · Remote</p>
+                    <ul>
+                        <li>Delivered 150+ development stories on the ServiceNow platform across critical security
+                            and GRC projects.</li>
+                        <li>Single-handedly built the MVP for the Chief Security Technology Office CISO dashboard,
+                            providing executive-level reporting on control metrics and KPIs.</li>
+                        <li>Engineered and implemented automated regression test suites, reducing targeted testing
+                            time from 3 days to 4 hours.</li>
+                        <li>Built automated data imports, reporting dashboards, and automated review/approval
+                            workflows.</li>
+                        <li>Supported security assessments, control reviews, and remediation tracking, translating
+                            technical data into clear management information for senior stakeholders.</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>Software Developer &amp; Consultant — Sparta Global</h3>
+                    <p class="meta">June 2024 – October 2024 · Remote</p>
+                    <ul>
+                        <li>Developed full-stack Java applications adhering to SOLID principles and best practices.</li>
+                        <li>Built a platform-agnostic test automation framework using Selenium, Cucumber, and
+                            RestAssured.</li>
+                        <li>Implemented and integrated REST APIs with Thymeleaf and Bootstrap; SQL/NoSQL/JDBC; unit
+                            testing with JUnit and Mockito.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="skills">
+                <div class="skills-category">
+                    <h2>Certifications</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>ServiceNow Certified System Administrator (CSA) — current, maintained April 2026</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>ServiceNow Certified Application Developer (CAD) — current, maintained April 2026</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>ServiceNow</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Glide APIs</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Flow Designer</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Script Includes</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Business Rules</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>REST/SOAP integrations</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Automated Test Framework (ATF)</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>GRC / IRM</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Dashboards</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>Security &amp; Compliance</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Access provisioning</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Compliance automation</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Security assurance tooling</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Risk &amp; remediation tracking</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Control metrics &amp; reporting</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>API security</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Client-server security</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>Languages</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Java</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>JavaScript</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Python</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>SQL</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>C++</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>C#</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>C</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>PHP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>Testing &amp; Automation</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Selenium</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Cucumber</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>RestAssured</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>JUnit</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Mockito</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>BDD</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>TDD</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Regression &amp; API testing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>Game Development</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Unreal Engine 4</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Unity</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Godot</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Gameplay programming</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Accessibility &amp; inclusive design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>Tools &amp; Platforms</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Git</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>GitHub Actions</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Bash</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Jira</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Confluence</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Spring Boot</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Google Firebase</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>JDBC</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>RESTful APIs</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>HTML5</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>CSS3</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Thymeleaf</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Bootstrap</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h2>Soft Skills</h2>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <p>Leadership</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Communication</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Team collaboration</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Mentoring &amp; training</p>
+                        </div>
+                        <div class="skill-item">
+                            <p>Project management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Phone: <a href="tel:+447763452092">+44 7763 452092</a>
+                <br><br>
+                Email: <a href="mailto:devcolyer@gmail.com">devcolyer@gmail.com</a>
+                <br><br>
+                <a href="https://www.linkedin.com/in/devcolyer">LinkedIn</a>&emsp;
+                <a href="https://github.com/Devin-Colyer">GitHub</a>&emsp;
+                <a href="https://devin-colyer.itch.io/">Itch.io</a>
+                <br><br>
+                <em>CV available on request — tailored to the role.</em>
+            </p>
+        </section>
+
+        <footer>
+            <p>Copyright &copy; 2026 Devin Colyer. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+<script src="js/navbar.js"></script>
+
 </html>
